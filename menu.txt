@@ -1,0 +1,5 @@
+Makanan,sayur asem,15000.0
+Makanan,asin,5000.0
+Minuman,teh hangat,5000.0
+Makanan,tempe goreng,1000.0
+Diskon,sayur asem,0.0
